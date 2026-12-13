@@ -1,0 +1,2 @@
+# Preserve the upstream MIT distribution byte-for-byte.
+qrcodegen.py whitespace=-blank-at-eol,-space-before-tab
